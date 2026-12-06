@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "iHZGL8mrm0c=",
+  "success": true,
+  "projectFilePath": "/Users/egor/University/nets/networking-solutions/hw3/TcpUdpPortScanner/TcpUdpPortScanner/TcpUdpPortScanner.csproj",
+  "expectedPackageFiles": [
+    "/var/folders/41/cgzf9njj6vb924gn8v9yrwzh0000gr/T/cursor-sandbox-cache/3b854977767a8c307c63f2a9b3427826/nuget/system.commandline/3.0.0/system.commandline.3.0.0.nupkg.sha512",
+    "/var/folders/41/cgzf9njj6vb924gn8v9yrwzh0000gr/T/cursor-sandbox-cache/3b854977767a8c307c63f2a9b3427826/nuget/system.memory/4.6.3/system.memory.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}
