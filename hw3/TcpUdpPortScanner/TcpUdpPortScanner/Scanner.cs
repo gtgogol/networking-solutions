@@ -51,7 +51,7 @@ public class Scanner(ScanOptions options)
         string? applicationProtocol = null;
         if (Options.Guess)
         {
-            var probes = new[] { ProtocolProbes.Dns(), ProtocolProbes.Http(), ProtocolProbes.Echo() };
+            var probes = new[] { ProtocolProbes.Http(), ProtocolProbes.Dns(), ProtocolProbes.Echo() };
             var buf = new byte[4096];
             foreach (var probe in probes)
             {
@@ -73,10 +73,7 @@ public class Scanner(ScanOptions options)
                     if (applicationProtocol is not null)
                         break;
                 }
-                catch (SocketException)
-                {
-                    
-                }
+                catch (SocketException) { }
                 catch (OperationCanceledException) when (!cancelationToken.IsCancellationRequested) {}
             }
         }
@@ -88,7 +85,7 @@ public class Scanner(ScanOptions options)
     {
         using var socket = new Socket(ip.AddressFamily, SocketType.Dgram, ProtocolType.Udp);
         await socket.ConnectAsync(ip, port, cancelationToken);
-        var probes = new[] { ProtocolProbes.Dns(), ProtocolProbes.Echo() };
+        var probes = new[] { ProtocolProbes.Dns(), ProtocolProbes.Http(), ProtocolProbes.Echo() };
         var buf = new byte[4096];
         string? applicationProtocol = null;
         foreach (var probe in probes)
