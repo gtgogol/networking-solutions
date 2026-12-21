@@ -149,19 +149,19 @@
     ]
   },
   "packageFolders": {
-    "/var/folders/41/cgzf9njj6vb924gn8v9yrwzh0000gr/T/cursor-sandbox-cache/3b854977767a8c307c63f2a9b3427826/nuget": {}
+    "C:\\Users\\egorg\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/egor/University/nets/networking-solutions/hw3/TcpUdpPortScanner/TcpUdpPortScanner/TcpUdpPortScanner.csproj",
+      "projectUniqueName": "C:\\Users\\egorg\\Desktop\\university\\Nets\\networking-solutions\\hw3\\TcpUdpPortScanner\\TcpUdpPortScanner\\TcpUdpPortScanner.csproj",
       "projectName": "portscan",
-      "projectPath": "/Users/egor/University/nets/networking-solutions/hw3/TcpUdpPortScanner/TcpUdpPortScanner/TcpUdpPortScanner.csproj",
-      "packagesPath": "/var/folders/41/cgzf9njj6vb924gn8v9yrwzh0000gr/T/cursor-sandbox-cache/3b854977767a8c307c63f2a9b3427826/nuget",
-      "outputPath": "/Users/egor/University/nets/networking-solutions/hw3/TcpUdpPortScanner/TcpUdpPortScanner/obj/",
+      "projectPath": "C:\\Users\\egorg\\Desktop\\university\\Nets\\networking-solutions\\hw3\\TcpUdpPortScanner\\TcpUdpPortScanner\\TcpUdpPortScanner.csproj",
+      "packagesPath": "C:\\Users\\egorg\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\egorg\\Desktop\\university\\Nets\\networking-solutions\\hw3\\TcpUdpPortScanner\\TcpUdpPortScanner\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/egor/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\egorg\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -212,7 +212,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.306/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
